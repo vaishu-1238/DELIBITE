@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>DeliBite</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<header class="hero">
+
+<div class="overlay">
+
+<div class="hero-text">
+
+<h1>🍽️ DeliBite</h1>
+
+<p>
+Fresh food delivered fast to your doorstep
+</p>
+
+</div>
+
+<img
+class="delivery-img"
+src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png"
+>
+
+</div>
+
+</header>
+
+<div class="controls">
+
+<input
+type="text"
+placeholder="Search foods..."
+id="search"
+>
+
+<select id="sort">
+
+<option value="">Sort</option>
+
+<option value="low">
+Price Low → High
+</option>
+
+<option value="high">
+Price High → Low
+</option>
+
+<option value="protein">
+High Protein
+</option>
+
+</select>
+
+<button onclick="toggleHealthMode()">
+
+Health Mode
+
+</button>
+
+</div>
+
+<div class="filters">
+
+<button onclick="filterCategory('all')">
+All
+</button>
+
+<button onclick="filterCategory('starter')">
+Starters
+</button>
+
+<button onclick="filterCategory('main')">
+Main Course
+</button>
+
+<button onclick="filterCategory('dessert')">
+Desserts
+</button>
+
+<button onclick="filterCategory('drinks')">
+Drinks
+</button>
+
+<select id="foodType">
+
+<option value="all">
+Show All
+</option>
+
+<option value="veg">
+Veg
+</option>
+
+<option value="non-veg">
+Non Veg
+</option>
+
+</select>
+
+</div>
+
+<div class="container">
+
+<div id="menu" class="menu"></div>
+
+<div class="cart">
+
+<h2>
+🛒 My Cart
+</h2>
+
+<div id="cartItems"></div>
+
+<h3>
+Total: ₹<span id="total">0</span>
+</h3>
+
+<button
+class="checkout-btn"
+onclick="checkout()"
+>
+
+Checkout
+
+</button>
+
+</div>
+
+</div>
+
+<div id="checkoutModal" class="modal">
+
+<div class="modal-box">
+
+<h2>
+Delivery Details
+</h2>
+
+<input
+type="text"
+id="name"
+placeholder="Your Name"
+>
+
+<input
+type="text"
+id="phone"
+placeholder="Phone Number"
+>
+
+<textarea
+id="address"
+placeholder="Address"
+></textarea>
+
+<select id="payment">
+
+<option value="">
+Payment Method
+</option>
+
+<option>
+Cash On Delivery
+</option>
+
+<option>
+UPI
+</option>
+
+<option>
+Card
+</option>
+
+</select>
+
+<button onclick="confirmOrder()">
+
+Confirm Order
+
+</button>
+
+<button onclick="closeModal()">
+
+Cancel
+
+</button>
+
+</div>
+
+</div>
+
+<div id="success" class="success">
+
+<div class="success-box">
+
+<h1>
+❤️🎉
+</h1>
+
+<h2>
+Order Successfully Placed
+</h2>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
